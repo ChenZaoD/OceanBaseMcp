@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# MCP config with real credentials (DO NOT COMMIT)
+.mcp.json
+
+# IDE
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Log files
+*.log
