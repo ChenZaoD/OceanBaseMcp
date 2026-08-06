@@ -1,6 +1,6 @@
 # OceanBase Oracle MCP Server
 
-让 AI 助手（Claude Code 等）通过 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) 直连 **OceanBase 数据库（Oracle 模式）**，无需离开聊天界面就能查询数据库、浏览表结构、导出 PL/SQL 源码、分析执行计划。
+让 AI 助手（Reasonix,Claude Code,Zcode 等）通过 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) 直连 **OceanBase 数据库（Oracle 模式）**，无需离开聊天界面就能查询数据库、浏览表结构、导出 PL/SQL 源码、分析执行计划。
 
 ## 功能一览
 
